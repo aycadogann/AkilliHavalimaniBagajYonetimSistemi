@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AkilliHavalimaniBagajYonetimSistemi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a66bb4cdc2ac19f446a57d04ab05f74e171922a9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a61dd7db113c5bd439ccc7af2c1597639d456d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("AkilliHavalimaniBagajYonetimSistemi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AkilliHavalimaniBagajYonetimSistemi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
