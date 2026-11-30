@@ -2,7 +2,7 @@
 public abstract class Bagaj
 {
     private int bagajAgirligi;
-    public string? BagajTakipNo { get; }
+    public readonly string? BagajTakipNo;
     public string? YolcuAdi { get; set; }
     public string? YolcuSoyadi { get; set; }
     public string? UcusNo { get; set; }
