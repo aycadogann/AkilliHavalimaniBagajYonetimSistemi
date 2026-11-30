@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|c:\\users\\asus\\desktop\\all.software\\2026\\akillihavalimanibagajyonetimsistemi\\akillihavalimanibagajyonetimsistemi\\ozelbagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|solutionrelative:akillihavalimanibagajyonetimsistemi\\ozelbagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|c:\\users\\asus\\desktop\\all.software\\2026\\akillihavalimanibagajyonetimsistemi\\akillihavalimanibagajyonetimsistemi\\standartbagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|solutionrelative:akillihavalimanibagajyonetimsistemi\\standartbagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|c:\\users\\asus\\desktop\\all.software\\2026\\akillihavalimanibagajyonetimsistemi\\akillihavalimanibagajyonetimsistemi\\kabinbagaji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|solutionrelative:akillihavalimanibagajyonetimsistemi\\kabinbagaji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|c:\\users\\asus\\desktop\\all.software\\2026\\akillihavalimanibagajyonetimsistemi\\akillihavalimanibagajyonetimsistemi\\bagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|solutionrelative:akillihavalimanibagajyonetimsistemi\\bagaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,19 +35,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "OzelBagaj.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\OzelBagaj.cs",
+              "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\OzelBagaj.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\OzelBagaj.cs",
+              "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\OzelBagaj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:47:38.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KabinBagaji.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\KabinBagaji.cs",
+              "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\KabinBagaji.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\KabinBagaji.cs",
+              "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\KabinBagaji.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:43:41.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StandartBagaj.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\StandartBagaj.cs",
+              "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\StandartBagaj.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\StandartBagaj.cs",
+              "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\StandartBagaj.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:28:40.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Bagaj.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\Bagaj.cs",
               "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\Bagaj.cs",
               "ToolTip": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\Bagaj.cs",
               "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\Bagaj.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAACAAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T10:12:58.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
               "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
@@ -43,8 +94,7 @@
               "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T08:17:21.394Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T08:17:21.394Z"
             }
           ]
         }
