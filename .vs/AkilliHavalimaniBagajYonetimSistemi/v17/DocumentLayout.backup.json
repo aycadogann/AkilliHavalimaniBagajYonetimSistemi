@@ -1,12 +1,37 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|c:\\users\\asus\\desktop\\all.software\\2026\\akillihavalimanibagajyonetimsistemi\\akillihavalimanibagajyonetimsistemi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E6D15FA-841C-4236-842F-A064D6806109}|AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi.csproj|solutionrelative:akillihavalimanibagajyonetimsistemi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
+              "RelativeDocumentMoniker": "AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\All.Software\\2026\\AkilliHavalimaniBagajYonetimSistemi\\AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
+              "RelativeToolTip": "AkilliHavalimaniBagajYonetimSistemi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:17:21.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
