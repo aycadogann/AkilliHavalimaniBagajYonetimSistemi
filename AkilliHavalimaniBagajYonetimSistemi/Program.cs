@@ -1,4 +1,6 @@
-﻿string secim;
+﻿using System.Text;
+
+string secim;
 
 Console.WriteLine(new string('=',45));
 Console.WriteLine("     HAVALİMANI BAGAJ YÖNETİM SİSTEMİ");
@@ -25,6 +27,64 @@ do
     Console.Write("\nSeçiminiz: ");
     secim= Console.ReadLine() ?? "0";
 
-
+    switch (secim)
+    {
+        case "1":
+            break;
+        case "2":
+            break;
+        case "3":
+            break;
+        case "4":
+            break;
+        case "5":
+            break;
+        case "6":
+            break;
+        case "7":
+            break;
+        case "8":
+            break;
+        case "9":
+            break;
+        case "10":
+            break;
+        case "11":
+            break;
+        case "12":
+            break;
+        case "13":
+            break;
+        case "14":
+            break;
+        case "15":
+            break;
+        case "16":
+            Console.WriteLine(Rapor());
+            break;
+        default:
+            Console.WriteLine("Geçersiz seçim!");
+            break;
+    }
 }
 while (secim!="0");
+
+string Rapor()
+{
+    StringBuilder sb=new StringBuilder();
+    sb.AppendLine("Toplam kayıtlı yolcu sayısı: ");
+    sb.AppendLine("Toplam kayıtlı bagaj sayısı: ");
+    sb.AppendLine("Toplam bagaj ağırlığı: ");
+    sb.AppendLine("Toplam bagaj geliri: ");
+    sb.AppendLine("En ağır bagaj: ");
+    sb.AppendLine("Ortalama bagaj ağırlığı: ");
+    sb.AppendLine("Uçuş bazında kapasite kullanımı: ");
+    sb.AppendLine("Kayıp bagaj sayısı: ");
+    sb.AppendLine("Teslim edilen bagaj sayısı: ");
+    sb.AppendLine("Güvenlik kontrolü bekleyen bagaj sayısı: ");
+    sb.AppendLine("Bagaj türlerine gör dağılım: ");
+    sb.AppendLine("En fazla bagaj sayısı: ");
+    
+    string rapor=sb.ToString();
+    return rapor;
+}
