@@ -2,15 +2,19 @@
 
 public class KabinBagaji : Bagaj
 {
+    public KabinBagaji(string? yolcuNo, string? ucusNo):base(yolcuNo,ucusNo)
+    {
+        
+    }
     public override bool GuvenlikKontrolü()
     {
         throw new NotImplementedException();
     }
 
-    public override int UcretHesapla()
+    public override int UcretHesapla(int bagajAgirligi)
     {
-        if (BagajAgirligi > 8)
-            return (BagajAgirligi - 8) * 200;
+        if (bagajAgirligi > 8)
+            return (bagajAgirligi - 8) * 200;
         return 0;
     }
 }

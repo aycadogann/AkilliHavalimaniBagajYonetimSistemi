@@ -2,16 +2,19 @@
 
 public class StandartBagaj : Bagaj
 {
+    public StandartBagaj(string? yolcuNumarasi, string? ucusNo) : base(yolcuNumarasi, ucusNo)
+    {
+    }
 
     public override bool GuvenlikKontrolü()
     {
         throw new NotImplementedException();
     }
 
-    public override int UcretHesapla()
+    public override int UcretHesapla(int bagajAgirligi)
     {
-        if (BagajAgirligi > 23)
-            return (BagajAgirligi - 23) * 150;
+        if (bagajAgirligi > 23)
+            return (bagajAgirligi - 23) * 150;
         return 0;
     }
 }
